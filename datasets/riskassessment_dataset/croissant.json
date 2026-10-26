@@ -89,7 +89,7 @@
       "description": "JSON Schema for the records",
       "contentUrl": "schema.json",
       "encodingFormat": "application/json",
-      "sha256": "75ae9981bc08d69ad0916706acf710946f1a892724d78ba8e0ed9f596305e79d"
+      "sha256": "0f8a10e18f91d61cb6794692dc5be1fefd61d03961f20e918c29a29e4d81f0ea"
     },
     {
       "@type": "cr:FileSet",
