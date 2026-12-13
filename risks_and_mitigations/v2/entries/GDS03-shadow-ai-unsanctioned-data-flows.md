@@ -87,6 +87,7 @@ Preconditions: unapproved tools reachable from corporate devices; no approved al
 | GDS03-T2-02 | **Data minimization at the boundary:** Send external models only the data the task needs, tokenized or anonymized where feasible. | Build | Data and ML engineering | Sampled outbound requests contain only necessary or tokenized fields |
 | GDS03-T2-03 | **SaaS security maturity assessments:** Assess the whole stack hosting the model: cloud region, access controls, incident history and sub-processors. | Both | Procurement | Assessment on file for each approved AI vendor |
 | GDS03-T2-04 | **Posture and endpoint monitoring:** Apply data security posture management and endpoint detection to internally hosted models adopted outside governance. | Buy | Security | An unregistered model host in a test deployment is detected |
+| GDS03-T2-05 | **Client-side ephemeral tokenization (zero-server boundary):** Replace regulated identifiers with session-scoped surrogate tokens in volatile client memory before network serialization, and restore outputs locally without routing raw data or token mappings through an intermediate cloud proxy or vault. | Both | Security | Outbound network captures contain zero plaintext regulated identifiers; closing the client session leaves no persistent local or remote token map |
 
 ### Tier 3 (Advanced)
 
@@ -101,7 +102,10 @@ None. This is a governance and behaviour risk, seen repeatedly in public inciden
 
 ## Incidents and research
 
-None recorded in v1.
+| Name | Type | Year | What it shows | Link |
+|---|---|---|---|---|
+| Samsung Electronics ChatGPT source-code and transcript leaks | Incident | 2023 | Engineers pasted proprietary semiconductor source code and internal meeting notes into a public chatbot within weeks of informal use, prompting an enterprise-wide ban on consumer GenAI tools | https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/ |
+| Zero-Trust Data Sanitization (ZTDS) Internet-Draft | Research / Spec | 2026 | Defines a client-side, volatile-memory reversible tokenization boundary to prevent raw sensitive-entity egress without adding a cloud DLP sub-processor | https://datatracker.ietf.org/doc/draft-sibiryakov-ztds-protocol/ |
 
 ## Mappings
 
@@ -119,6 +123,8 @@ None recorded in v1.
 3. SoSafe, "How leaders can govern Shadow AI". https://sosafe-awareness.com/blog/shadow-ai-risks-culture-safe-ai-use/
 4. GDT, "Why you need to address Shadow AI, and how to get started". https://gdt.com/blog/why-you-need-to-address-shadow-ai-and-how-to-get-started/
 5. BDO, "Shadow AI: The Next Generation of Shadow IT". No link given in v1.
+6. TechCrunch, "Samsung bans use of generative AI tools like ChatGPT after April internal data leak", May 2023. https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/
+7. I. Sibiryakov, "The Zero-Trust Data Sanitization (ZTDS) Protocol for Frontier Artificial Intelligence Ingestion", IETF Internet-Draft `draft-sibiryakov-ztds-protocol`, 2026. https://datatracker.ietf.org/doc/draft-sibiryakov-ztds-protocol/
 ---
 
 ## Conversion notes (delete before publishing)
