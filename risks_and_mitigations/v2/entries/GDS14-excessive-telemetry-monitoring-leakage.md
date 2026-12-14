@@ -112,7 +112,7 @@ None. This is a systemic pattern behind many token and secret leaks, where the o
 1. OpenAI, "What to know about a recent Mixpanel security incident", 2025. https://openai.com/index/mixpanel-incident/
 2. Datadog, "LLM Observability" documentation. https://docs.datadoghq.com/llm_observability/
 3. Datadog, "Prompt tracking for LLM applications". https://docs.datadoghq.com/llm_observability/monitoring/prompt_tracking/
-4. Datadog, "LLM Observability" product page. https://www.datadoghq.com/product/llm-observability/
+4. OpenTelemetry, "Semantic conventions for generative AI spans," section "Capturing instructions, inputs, and outputs." https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md#capturing-instructions-inputs-and-outputs
 ---
 
 ## Conversion notes (delete before publishing)
