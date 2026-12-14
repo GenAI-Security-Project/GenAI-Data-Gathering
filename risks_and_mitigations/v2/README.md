@@ -10,7 +10,7 @@ v2 is the next iteration of the OWASP GenAI Data Security Risks and Mitigations.
 |---|---|
 | [`GDS-v2-overview.md`](GDS-v2-overview.md) | The overview: what changes from v1, the scope statement, the ranking method, the roadmap |
 | [`GDS-v2-entry-template.md`](GDS-v2-entry-template.md) | The blank template every entry follows |
-| [`GDS-v2-diagram-standard.md`](GDS-v2-diagram-standard.md) | The standard for the diagram each entry will carry |
+| [`GDS-v2-diagram-standard.md`](diagrams/GDS-v2-diagram-standard.md) | The standard for the diagram each entry will carry |
 | [`entries/`](entries/) | One Markdown file per risk |
 | [`diagrams/`](diagrams/) | The diagram generator, one spec per entry, and the generated images |
 
