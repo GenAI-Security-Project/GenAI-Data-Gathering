@@ -1,4 +1,4 @@
-# GDS24:2027 — Trusting AI-Generated Classification and Metadata
+# GDS22:2027 — Trusting AI-Generated Classification and Metadata
 
 > AI models label data sensitivity and write catalog metadata, and access, masking and retention controls trust those labels, so a wrong or manipulated label exposes data.
 
@@ -73,27 +73,27 @@ Preconditions: AI labels or metadata drive access, masking, retention or residen
 
 | ID | Control | Scope | Owner | Verification |
 |---|---|---|---|---|
-| GDS24-T1-01 | **Human approval to lower protection:** Require a person to approve any AI-made label that removes or weakens masking, access limits, retention or residency rules. | Both | Security | A test downgrade by the classifier stays pending until a person approves it |
-| GDS24-T1-02 | **Label provenance:** Store with every label and description whether a person or a model made it, with the model, version and time. | Both | Data and ML engineering | A catalog export shows the source, model and version of every label |
-| GDS24-T1-03 | **Fixed rules for known sensitive data:** Protect known sensitive data with deterministic rules, such as patterns, schemas or source system, that AI labels cannot override. | Both | Data and ML engineering | A column that matches a fixed rule stays masked when the AI label says it is not sensitive |
-| GDS24-T1-04 | **Protected by default:** Treat unlabeled data, and data labeled with low confidence, as sensitive until it is reviewed. | Both | Security | A new unlabeled table is masked by default |
+| GDS22-T1-01 | **Human approval to lower protection:** Require a person to approve any AI-made label that removes or weakens masking, access limits, retention or residency rules. | Both | Security | A test downgrade by the classifier stays pending until a person approves it |
+| GDS22-T1-02 | **Label provenance:** Store with every label and description whether a person or a model made it, with the model, version and time. | Both | Data and ML engineering | A catalog export shows the source, model and version of every label |
+| GDS22-T1-03 | **Fixed rules for known sensitive data:** Protect known sensitive data with deterministic rules, such as patterns, schemas or source system, that AI labels cannot override. | Both | Data and ML engineering | A column that matches a fixed rule stays masked when the AI label says it is not sensitive |
+| GDS22-T1-04 | **Protected by default:** Treat unlabeled data, and data labeled with low confidence, as sensitive until it is reviewed. | Both | Security | A new unlabeled table is masked by default |
 
 ### Tier 2 (Hardening)
 
 | ID | Control | Scope | Owner | Verification |
 |---|---|---|---|---|
-| GDS24-T2-01 | **Content is data, not instructions:** Strip hidden text, scan for instructions and pass content to the classifier as data, separate from its instructions. | Build | Data and ML engineering | Test files with hidden label instructions get the correct label |
-| GDS24-T2-02 | **Second check on downgrades:** Confirm every downgrade with an independent method, such as pattern detection or a different model. | Build | Data and ML engineering | Reports show no downgrade without a second check |
-| GDS24-T2-03 | **Review model changes like policy changes:** Before a model or prompt update takes effect, run it on a labeled reference set and review the label changes. | Both | Security | Each update has a change record with reference-set results |
-| GDS24-T2-04 | **AI metadata is untrusted input:** Mark AI-written descriptions and tags as untrusted when they are given to copilots or agents. | Build | Security | Agent context marks catalog text as data, not instructions |
+| GDS22-T2-01 | **Content is data, not instructions:** Strip hidden text, scan for instructions and pass content to the classifier as data, separate from its instructions. | Build | Data and ML engineering | Test files with hidden label instructions get the correct label |
+| GDS22-T2-02 | **Second check on downgrades:** Confirm every downgrade with an independent method, such as pattern detection or a different model. | Build | Data and ML engineering | Reports show no downgrade without a second check |
+| GDS22-T2-03 | **Review model changes like policy changes:** Before a model or prompt update takes effect, run it on a labeled reference set and review the label changes. | Both | Security | Each update has a change record with reference-set results |
+| GDS22-T2-04 | **AI metadata is untrusted input:** Mark AI-written descriptions and tags as untrusted when they are given to copilots or agents. | Build | Security | Agent context marks catalog text as data, not instructions |
 
 ### Tier 3 (Advanced)
 
 | ID | Control | Scope | Owner | Verification |
 |---|---|---|---|---|
-| GDS24-T3-01 | **Label drift monitoring:** Alert when the share of assets labeled sensitive drops, or when many labels change at once. | Build | Security | An alert fires on a simulated bulk downgrade |
-| GDS24-T3-02 | **Red teaming the classifier:** Test the classifier on a schedule with injected instructions and disguised sensitive data. | Build | Security | A red team report gives the downgrade rate |
-| GDS24-T3-03 | **Sampling audit:** Have people audit a random sample of AI-labeled assets, weighted toward non-sensitive labels. | Both | Privacy and legal | Each audit records the sample size and error rate |
+| GDS22-T3-01 | **Label drift monitoring:** Alert when the share of assets labeled sensitive drops, or when many labels change at once. | Build | Security | An alert fires on a simulated bulk downgrade |
+| GDS22-T3-02 | **Red teaming the classifier:** Test the classifier on a schedule with injected instructions and disguised sensitive data. | Build | Security | A red team report gives the downgrade rate |
+| GDS22-T3-03 | **Sampling audit:** Have people audit a random sample of AI-labeled assets, weighted toward non-sensitive labels. | Both | Privacy and legal | Each audit records the sample size and error rate |
 
 ## Known CVEs and exploits
 
@@ -115,7 +115,7 @@ Preconditions: AI labels or metadata drive access, masking, retention or residen
 | Framework | Codes |
 |---|---|
 | Related entries in this document | GDS01, GDS05, GDS07, GDS08 |
-| OWASP Top 10 for LLM Applications | LLM01:2026, LLM09:2026 |
+| OWASP Top 10 for LLM Applications | LLM01:2026, LLM07:2026, LLM10:2026 |
 | OWASP Top 10 for Agentic Applications | ASI06 |
 | Regulations and standards | GDPR Art. 5, 30 and 32; ISO/IEC 27001:2022 Annex A 5.12 and 5.13 |
 
