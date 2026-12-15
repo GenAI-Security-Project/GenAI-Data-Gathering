@@ -100,19 +100,19 @@ Preconditions: query access to the model or assistant; unredacted data in traini
 
 ## Known CVEs and exploits
 
-| CVE | Product | Year | What it shows | Link |
+| CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
-| CVE-2025-32711 | Microsoft 365 Copilot ("EchoLeak") | 2025 | A crafted email made the assistant send data from the user's context to an attacker, with no user action | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32711 |
-| CVE-2024-5184 | EmailGPT | 2024 | Direct prompt injection let a user take over the service logic | https://nvd.nist.gov/vuln/detail/CVE-2024-5184 |
-| CVE-2026-0612 | The Librarian | 2026 | The assistant's `web_fetch` tool leaked information and could proxy requests through the vendor's infrastructure | https://nvd.nist.gov/vuln/detail/CVE-2026-0612 |
+| CVE-2025-32711 | Microsoft 365 Copilot ("EchoLeak") | 06/11/2025 | A crafted email made the assistant send data from the user's context to an attacker, with no user action | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32711 |
+| CVE-2024-5184 | EmailGPT | 06/05/2024 | Direct prompt injection let a user take over the service logic | https://nvd.nist.gov/vuln/detail/CVE-2024-5184 |
+| CVE-2026-0612 | The Librarian | 01/16/2026 | The assistant's `web_fetch` tool leaked information and could proxy requests through the vendor's infrastructure | https://nvd.nist.gov/vuln/detail/CVE-2026-0612 |
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| Markdown injection in Copilot Chat and Gemini | Research | 2025 | Rendered images can carry context data to an attacker's server | https://checkmarx.com/zero-post/exploiting-markdown-injection-in-ai-agents-microsoft-copilot-chat-and-google-gemini/ |
-| Image-rendering exfiltration in Sourcegraph Amp | Research | 2025 | The same channel in a coding agent; fixed by the vendor | https://embracethered.com/blog/posts/2025/amp-code-fixed-data-exfiltration-via-images |
-| Split-value leak in a streaming PII redactor (Mastra `PIIDetector`) | Research | 2026 | A redactor that checked streamed text with a fixed carry-over logged a redaction after the first part of the value had been sent; the fix holds text back | https://github.com/mastra-ai/mastra/issues/23783 |
+| Markdown injection in Copilot Chat and Gemini | Research | 12/04/2025 | Rendered images can carry context data to an attacker's server | https://checkmarx.com/zero-post/exploiting-markdown-injection-in-ai-agents-microsoft-copilot-chat-and-google-gemini/ |
+| Image-rendering exfiltration in Sourcegraph Amp | Research | 08/17/2025 | The same channel in a coding agent; fixed by the vendor | https://embracethered.com/blog/posts/2025/amp-code-fixed-data-exfiltration-via-images |
+| Split-value leak in a streaming PII redactor (Mastra `PIIDetector`) | Research | 09/13/2026 | A redactor that checked streamed text with a fixed carry-over logged a redaction after the first part of the value had been sent; the fix holds text back | https://github.com/mastra-ai/mastra/issues/23783 |
 
 ## Mappings
 
