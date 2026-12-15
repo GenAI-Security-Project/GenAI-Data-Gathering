@@ -95,18 +95,18 @@ Preconditions: free-form query generation; a single privileged connection; no ro
 
 ## Known CVEs and exploits
 
-| CVE | Product | Year | What it shows | Link |
+| CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
-| CVE-2024-8309 | LangChain GraphCypherQAChain | 2024 | Prompt injection made the model generate malicious Cypher queries, allowing unauthorized access or changes in Neo4j | https://nvd.nist.gov/vuln/detail/CVE-2024-8309 |
-| CVE-2024-7042 | LangChain.js GraphCypherQAChain | 2024 | Prompt injection led to query injection: data manipulation, exfiltration, deletion and cross-tenant access | https://nvd.nist.gov/vuln/detail/CVE-2024-7042 |
+| CVE-2024-8309 | LangChain GraphCypherQAChain | 10/29/2024 | Prompt injection made the model generate malicious Cypher queries, allowing unauthorized access or changes in Neo4j | https://nvd.nist.gov/vuln/detail/CVE-2024-8309 |
+| CVE-2024-7042 | LangChain.js GraphCypherQAChain | 10/29/2024 | Prompt injection led to query injection: data manipulation, exfiltration, deletion and cross-tenant access | https://nvd.nist.gov/vuln/detail/CVE-2024-7042 |
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| Prompt-to-SQL (P2SQL) injections | Research | 2025 | Prompts to LangChain and LlamaIndex applications produced harmful SQL across seven LLMs | https://arxiv.org/abs/2308.01990 |
-| Text-to-SQL modules in commercial applications | Research | 2022 | The text-to-SQL modules of six commercial applications could be made to produce malicious SQL | https://arxiv.org/abs/2211.15363 |
-| TrojanSQL | Research | 2023 | A backdoor planted by poisoning makes a text-to-SQL model emit injected SQL when a trigger appears | https://aclanthology.org/2023.emnlp-main.264/ |
+| Prompt-to-SQL (P2SQL) injections | Research | 08/03/2023 | Prompts to LangChain and LlamaIndex applications produced harmful SQL across seven LLMs | https://arxiv.org/abs/2308.01990 |
+| Text-to-SQL modules in commercial applications | Research | 11/28/2022 | The text-to-SQL modules of six commercial applications could be made to produce malicious SQL | https://arxiv.org/abs/2211.15363 |
+| TrojanSQL | Research | 12/06/2023 | A backdoor planted by poisoning makes a text-to-SQL model emit injected SQL when a trigger appears | https://aclanthology.org/2023.emnlp-main.264/ |
 
 ## Mappings
 

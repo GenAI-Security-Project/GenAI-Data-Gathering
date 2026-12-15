@@ -97,7 +97,7 @@ None. No specific CVE. Poisoning of crowdsourced datasets is a documented attack
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
 | Grok retrieval incident | Incident | Not dated in v1 | A production retrieval-augmented system ingested externally introduced false information and presented it as authoritative | No link given in v1 |
 

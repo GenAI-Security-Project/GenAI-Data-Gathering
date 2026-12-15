@@ -98,10 +98,10 @@ Preconditions: exposed or unauthenticated endpoints; client-side tenant filters 
 
 ## Known CVEs and exploits
 
-| CVE | Product | Year | What it shows | Link |
+| CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
-| CVE-2024-3829 | Qdrant | 2024 | Arbitrary file upload, with possible remote code execution | https://nvd.nist.gov/vuln/detail/CVE-2024-3829 |
-| CVE-2024-3584 | Qdrant | 2024 | Path traversal through snapshot upload | https://nvd.nist.gov/vuln/detail/CVE-2024-3584 |
+| CVE-2024-3829 | Qdrant | 06/03/2024 | Arbitrary file upload, with possible remote code execution | https://nvd.nist.gov/vuln/detail/CVE-2024-3829 |
+| CVE-2024-3584 | Qdrant | 05/30/2024 | Path traversal through snapshot upload | https://nvd.nist.gov/vuln/detail/CVE-2024-3584 |
 
 ## Incidents and research
 

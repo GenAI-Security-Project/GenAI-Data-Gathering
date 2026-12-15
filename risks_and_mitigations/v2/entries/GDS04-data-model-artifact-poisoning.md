@@ -100,18 +100,18 @@ Preconditions: artifacts pulled without verification; unsigned artifacts accepte
 
 ## Known CVEs and exploits
 
-| CVE | Product | Year | What it shows | Link |
+| CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
-| CVE-2025-24357 | vLLM | 2025 | Insecure loading of checkpoints from a model hub allowed remote code execution through a malicious model file | https://nvd.nist.gov/vuln/detail/CVE-2025-24357 |
+| CVE-2025-24357 | vLLM | 01/27/2025 | Insecure loading of checkpoints from a model hub allowed remote code execution through a malicious model file | https://nvd.nist.gov/vuln/detail/CVE-2025-24357 |
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| PyTorch-nightly dependency poisoning | Incident | 2022 | A poisoned build dependency exfiltrated environment variables and credentials from ML pipelines | https://thehackernews.com/2023/01/pytorch-machine-learning-framework.html |
-| Hugging Face Spaces secrets exposure | Incident | 2024 | Leaked platform tokens gave access to private data and training stores | No link given in v1 |
-| Backdoors in chat templates | Research | 2026 | Hidden instructions in inference-time artifacts, with no change to weights | https://arxiv.org/abs/2602.04653 |
-| Small-sample poisoning | Research | 2025 | 250 poisoned samples measurably changed model behaviour | https://www.anthropic.com/research/small-samples-poison |
+| PyTorch-nightly dependency poisoning | Incident | 12/31/2022 | A poisoned build dependency exfiltrated environment variables and credentials from ML pipelines | https://thehackernews.com/2023/01/pytorch-machine-learning-framework.html |
+| Hugging Face Spaces secrets exposure | Incident | 05/31/2024 | Leaked platform tokens gave access to private data and training stores | No link given in v1 |
+| Backdoors in chat templates | Research | 02/04/2026 | Hidden instructions in inference-time artifacts, with no change to weights | https://arxiv.org/abs/2602.04653 |
+| Small-sample poisoning | Research | 10/09/2025 | 250 poisoned samples measurably changed model behaviour | https://www.anthropic.com/research/small-samples-poison |
 
 ## Mappings
 

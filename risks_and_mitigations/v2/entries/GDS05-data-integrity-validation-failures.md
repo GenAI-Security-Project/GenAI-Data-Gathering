@@ -88,10 +88,10 @@ Preconditions: validation that checks format only; import routines that follow s
 
 ## Known CVEs and exploits
 
-| CVE | Product | Year | What it shows | Link |
+| CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
-| CVE-2024-3584 | Qdrant | 2024 | Path traversal in snapshot upload allowed arbitrary file write on the host | https://nvd.nist.gov/vuln/detail/CVE-2024-3584 |
-| CVE-2024-3829 | Qdrant | 2024 | A related arbitrary file write in snapshot handling | https://nvd.nist.gov/vuln/detail/CVE-2024-3829 |
+| CVE-2024-3584 | Qdrant | 05/30/2024 | Path traversal in snapshot upload allowed arbitrary file write on the host | https://nvd.nist.gov/vuln/detail/CVE-2024-3584 |
+| CVE-2024-3829 | Qdrant | 06/03/2024 | A related arbitrary file write in snapshot handling | https://nvd.nist.gov/vuln/detail/CVE-2024-3829 |
 
 ## Incidents and research
 
