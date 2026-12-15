@@ -97,18 +97,18 @@ Preconditions: AI labels or metadata drive access, masking, retention or residen
 
 ## Known CVEs and exploits
 
-| CVE | Product | Year | What it shows | Link |
+| CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
-| CVE-2026-56349 | n8n Guardrail node | 2026 | Crafted input got past an LLM check that decided whether content could pass, so the content steered its own verdict | https://www.cve.org/CVERecord?id=CVE-2026-56349 |
+| CVE-2026-56349 | n8n Guardrail node | 07/15/2026 | Crafted input got past an LLM check that decided whether content could pass, so the content steered its own verdict | https://www.cve.org/CVERecord?id=CVE-2026-56349 |
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| Real-world prompt injection in resume screening | Research | 2026 | About 1% of 200,000 real resumes contained hidden instructions aimed at LLM screening | https://arxiv.org/abs/2605.28999 |
-| Class-directive prompt injection | Research | 2025 | An instruction inside the input can make an LLM classifier return the wrong class | https://arxiv.org/abs/2511.21752 |
-| DataFlip | Research | 2025 | An LLM that judges whether input is clean can be made to call contaminated input clean, with detection as low as 0% | https://arxiv.org/abs/2507.05630 |
-| Contextual sensitive data detection | Research | 2025 | Sensitive data detection depends on context; commercial tools reached 63% recall on the benchmark | https://arxiv.org/abs/2512.04120 |
+| Real-world prompt injection in resume screening | Research | 05/27/2026 | About 1% of 200,000 real resumes contained hidden instructions aimed at LLM screening | https://arxiv.org/abs/2605.28999 |
+| Class-directive prompt injection | Research | 11/23/2025 | An instruction inside the input can make an LLM classifier return the wrong class | https://arxiv.org/abs/2511.21752 |
+| DataFlip | Research | 07/08/2025 | An LLM that judges whether input is clean can be made to call contaminated input clean, with detection as low as 0% | https://arxiv.org/abs/2507.05630 |
+| Contextual sensitive data detection | Research | 12/02/2025 | Sensitive data detection depends on context; commercial tools reached 63% recall on the benchmark | https://arxiv.org/abs/2512.04120 |
 
 ## Mappings
 
