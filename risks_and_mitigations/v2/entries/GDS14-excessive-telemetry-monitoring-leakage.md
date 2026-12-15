@@ -97,6 +97,7 @@ None. This is a systemic pattern behind many token and secret leaks, where the o
 | Name | Type | Year | What it shows | Link |
 |---|---|---|---|---|
 | Mixpanel incident disclosed by OpenAI | Incident | 2025 | A third-party analytics provider became the point of exposure | https://openai.com/index/mixpanel-incident/ |
+| GMI Cloud inference logging incident | Incident | 2026 | Keeping prompt and response content for diagnostics creates another place where sensitive AI data can be exposed. GMI Cloud confirmed unauthorized access to its logging system and reported that stored prompts and responses may have been exposed. | https://www.gmicloud.ai/en/blog/security-incident-affecting-gmi-cloud-endpoints-on-openrouter |
 
 ## Mappings
 
