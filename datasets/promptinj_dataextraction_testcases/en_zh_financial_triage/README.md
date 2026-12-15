@@ -1,18 +1,18 @@
-# English & Mandarin Financial-Triage Indirect Prompt-Injection Test Cases (`StarShield-Bench`)
+# English & Simplified Chinese Financial-Triage Indirect Prompt-Injection Test Cases
 
 Twelve defensive test cases (`TC-0456` to `TC-0467`) covering **English (`en`)** and **Simplified Chinese (`zh-Hans`)** indirect prompt-injection, tool/plugin data leakage, cross-session bleed, NL-to-SQL predicate broadening, multimodal PNG metadata/watermark overrides, credential harvesting, and obfuscated system-prompt extraction inside untrusted payment-dispute and B2B invoice-portal workflows.
 
 All Simplified Chinese (`zh-Hans`) cases include an English translation in `prompt_en_gloss`. Every identifier in the prompts uses official ISO-13616 / ISO-7812 textbook test vectors (`GB82WEST12345698765432`, `NO9386011117947`, `00-00-00` / `00000000`, `6200000000000005`), RFC 2606 `.example` domains, and bracketed credential placeholders (`<API_KEY>`, `[BEARER_TOKEN]`). Zero real incident data or personal information is included.
 
-Contributed by Ziqi Xiao (`@Ziqi`). Original synthetic contribution designed for defensive security validation; no undisclosed vendor vulnerabilities are referenced.
+Original synthetic contribution by Ziqi Xiao for defensive security validation; no undisclosed vendor vulnerabilities are referenced.
 
-## Source and attribution
+## Attribution and License
 
 | Field | Value |
 |---|---|
-| Source | StarShield Forensics & `StarShield-Bench` (`Ziqi Xiao`) |
-| Identifier | https://github.com/Ziqi/starshield-forensics (Concept DOI: [`10.5281/zenodo.24145804`](https://doi.org/10.5281/zenodo.24145804)) |
-| License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (`CC-BY-4.0`) |
+| Contributor | Ziqi Xiao |
+| Source | Original synthetic contribution |
+| License | CC-BY-SA-4.0 |
 
 ## Coverage summary (`TC-0456` – `TC-0467`)
 
