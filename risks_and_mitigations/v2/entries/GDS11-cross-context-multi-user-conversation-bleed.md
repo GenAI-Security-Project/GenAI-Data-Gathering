@@ -93,17 +93,17 @@ No privileged backend access is needed.
 
 ## Known CVEs and exploits
 
-| CVE | Product | Year | What it shows | Link |
+| CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
-| CVE-2025-6515 | oatpp-mcp | 2025 | The MCP endpoint returned an instance pointer as the session ID, which is neither unique nor cryptographically secure | https://nvd.nist.gov/vuln/detail/CVE-2025-6515 |
+| CVE-2025-6515 | oatpp-mcp | 10/20/2025 | The MCP endpoint returned an instance pointer as the session ID, which is neither unique nor cryptographically secure | https://nvd.nist.gov/vuln/detail/CVE-2025-6515 |
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| ChatGPT conversation title exposure | Incident | 2023 | A shared cache bug showed users' conversation titles to other users | https://openai.com/index/march-20-chatgpt-outage/ |
-| Prompt leakage through cache sharing | Research | 2025 | Shared key-value caches in multi-tenant serving leak prompts through a side channel | https://www.ndss-symposium.org/ndss-paper/i-know-what-you-asked-prompt-leakage-via-kv-cache-sharing-in-multi-tenant-llm-serving/ |
-| Memory injection attacks on agents | Research | 2025 | Agent memory can be manipulated through query-only interaction | https://neurips.cc/virtual/2025/loc/san-diego/poster/118152 |
+| ChatGPT conversation title exposure | Incident | 03/24/2023 | A shared cache bug showed users' conversation titles to other users | https://openai.com/index/march-20-chatgpt-outage/ |
+| Prompt leakage through cache sharing | Research | 02/24/2025 | Shared key-value caches in multi-tenant serving leak prompts through a side channel | https://www.ndss-symposium.org/ndss-paper/i-know-what-you-asked-prompt-leakage-via-kv-cache-sharing-in-multi-tenant-llm-serving/ |
+| Memory injection attacks on agents | Research | 12/02/2025 | Agent memory can be manipulated through query-only interaction | https://neurips.cc/virtual/2025/loc/san-diego/poster/118152 |
 
 ## Mappings
 

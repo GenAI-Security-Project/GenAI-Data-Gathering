@@ -98,16 +98,16 @@ Preconditions: inherited or shared tokens; no per-agent identity; scopes granted
 
 ## Known CVEs and exploits
 
-| CVE | Product | Year | What it shows | Link |
+| CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
-| CVE-2026-77776 | Headroom LLM proxy | 2026 | The proxy took the memory owner from a client-supplied user ID header, so any caller could read or write another user's stored memory | https://nvd.nist.gov/vuln/detail/CVE-2026-77776 |
-| CVE-2026-71416 | Headroom LLM proxy | 2026 | The proxy did not check the origin of WebSocket requests, so any web page could send LLM requests with its stored API key | https://nvd.nist.gov/vuln/detail/CVE-2026-71416 |
+| CVE-2026-77776 | Headroom LLM proxy | 08/21/2026 | The proxy took the memory owner from a client-supplied user ID header, so any caller could read or write another user's stored memory | https://nvd.nist.gov/vuln/detail/CVE-2026-77776 |
+| CVE-2026-71416 | Headroom LLM proxy | 09/11/2026 | The proxy did not check the origin of WebSocket requests, so any web page could send LLM requests with its stored API key | https://nvd.nist.gov/vuln/detail/CVE-2026-71416 |
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| Hugging Face Spaces secrets exposure | Incident | 2024 | Leaked platform tokens opened paths into AI data stores | https://huggingface.co/blog/space-secrets-disclosure |
+| Hugging Face Spaces secrets exposure | Incident | 05/31/2024 | Leaked platform tokens opened paths into AI data stores | https://huggingface.co/blog/space-secrets-disclosure |
 
 ## Mappings
 

@@ -94,9 +94,9 @@ None. This is a systemic pattern behind many token and secret leaks, where the o
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| Mixpanel incident disclosed by OpenAI | Incident | 2025 | A third-party analytics provider became the point of exposure | https://openai.com/index/mixpanel-incident/ |
+| Mixpanel incident disclosed by OpenAI | Incident | 11/26/2025 | A third-party analytics provider became the point of exposure | https://openai.com/index/mixpanel-incident/ |
 
 ## Mappings
 
