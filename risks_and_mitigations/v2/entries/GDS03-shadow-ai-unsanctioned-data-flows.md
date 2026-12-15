@@ -101,9 +101,9 @@ None. This is a governance and behaviour risk, seen repeatedly in public inciden
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| Samsung Electronics ChatGPT source-code and transcript leaks | Incident | 2023 | Engineers pasted proprietary semiconductor source code and internal meeting notes into a public chatbot within weeks of being permitted to use it, prompting an enterprise-wide ban on consumer GenAI tools | https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/ |
+| Samsung Electronics ChatGPT source-code and transcript leaks | Incident | 03/30/2023 | Engineers pasted proprietary semiconductor source code and internal meeting notes into a public chatbot within weeks of being permitted to use it, prompting an enterprise-wide ban on consumer GenAI tools | https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/ |
 
 ## Mappings
 
