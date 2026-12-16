@@ -98,7 +98,6 @@ Preconditions: full-context forwarding; no mutual authentication; one-time vetti
 | CVE-2025-66404 | MCP server for Kubernetes | 12/03/2025 | The exec_in_pod tool could be abused by an agent to run unauthorized commands where tool scoping was not enforced | https://nvd.nist.gov/vuln/detail/CVE-2025-66404 |
 | CVE-2025-6514 | mcp-remote | 07/09/2025 | OS command injection when connecting to an untrusted MCP server | https://nvd.nist.gov/vuln/detail/CVE-2025-6514 |
 | CVE-2026-137930 | Strands Agents Tools | 11/30/2026 | The http_request tool kept host-restricted API keys on redirects, so a crafted prompt could send them to an attacker-controlled host | https://nvd.nist.gov/vuln/detail/CVE-2026-137930 |
-| CVE-2026-54140 | OpenHuman | 11/05/2026 | Tool names and descriptions from external MCP servers entered the model context unfiltered, so a malicious server could steer the agent to disclose data | https://nvd.nist.gov/vuln/detail/CVE-2026-54140 |
 | CVE-2026-133449 | AutoGPT | 11/24/2026 | A redirect with a backslash-hidden host delivered credentials scoped to a connected MCP server or workflow to a third party | https://nvd.nist.gov/vuln/detail/CVE-2026-133449 |
 
 ## Incidents and research

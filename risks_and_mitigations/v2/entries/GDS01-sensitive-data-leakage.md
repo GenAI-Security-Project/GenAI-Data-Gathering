@@ -105,7 +105,6 @@ Preconditions: query access to the model or assistant; unredacted data in traini
 | CVE-2025-32711 | Microsoft 365 Copilot ("EchoLeak") | 06/11/2025 | A crafted email made the assistant send data from the user's context to an attacker, with no user action | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32711 |
 | CVE-2024-5184 | EmailGPT | 06/05/2024 | Direct prompt injection let a user take over the service logic | https://nvd.nist.gov/vuln/detail/CVE-2024-5184 |
 | CVE-2026-0612 | The Librarian | 01/16/2026 | The assistant's `web_fetch` tool leaked information and could proxy requests through the vendor's infrastructure | https://nvd.nist.gov/vuln/detail/CVE-2026-0612 |
-| CVE-2026-121558 | intelligent-audit-system (AuditPilot) | 11/03/2026 | The agentic RAG metadata check trusted a caller-supplied project ID, so a user scoped to one project could retrieve knowledge chunks from other projects | https://nvd.nist.gov/vuln/detail/CVE-2026-121558 |
 | CVE-2026-135614 | Amazon ECS MCP Server | 11/24/2026 | The troubleshooting tool failed to redact cleartext container environment values and secret references, which prompt injection could make the agent return | https://nvd.nist.gov/vuln/detail/CVE-2026-135614 |
 
 ## Incidents and research

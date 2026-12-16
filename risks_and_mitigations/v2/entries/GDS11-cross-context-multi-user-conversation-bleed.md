@@ -98,7 +98,6 @@ No privileged backend access is needed.
 | CVE-2025-6515 | oatpp-mcp | 10/20/2025 | The MCP endpoint returned an instance pointer as the session ID, which is neither unique nor cryptographically secure | https://nvd.nist.gov/vuln/detail/CVE-2025-6515 |
 | CVE-2026-137477 | vLLM | 11/26/2026 | Under async scheduling with pipeline parallelism, stale tokens from an earlier request in the same batch slot reached the model, exposing one user's context in another user's response | https://nvd.nist.gov/vuln/detail/CVE-2026-137477 |
 | CVE-2026-125325 | pgEdge RAG Server | 11/10/2026 | A keyword index shared across concurrent requests let one query search a corpus filled under another request's filter, returning other tenants' documents | https://nvd.nist.gov/vuln/detail/CVE-2026-125325 |
-| CVE-2026-133853 | FlowIntel | 11/20/2026 | The chatbot shared one MCP session and a process-wide API key across users, so a tool call could run with another user's identity and read their data | https://nvd.nist.gov/vuln/detail/CVE-2026-133853 |
 
 ## Incidents and research
 

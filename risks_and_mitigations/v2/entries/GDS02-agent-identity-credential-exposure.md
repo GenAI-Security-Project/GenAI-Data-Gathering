@@ -104,7 +104,6 @@ Preconditions: inherited or shared tokens; no per-agent identity; scopes granted
 | CVE-2026-71416 | Headroom LLM proxy | 09/11/2026 | The proxy did not check the origin of WebSocket requests, so any web page could send LLM requests with its stored API key | https://nvd.nist.gov/vuln/detail/CVE-2026-71416 |
 | CVE-2026-130796 | Flowise | 11/17/2026 | A public chatflow endpoint returned the MCP server bearer token, letting unauthenticated callers invoke the owner's chatflows and spend its model quota | https://nvd.nist.gov/vuln/detail/CVE-2026-130796 |
 | CVE-2026-123272 | mcp-go | 11/05/2026 | The OAuth client accepted a resource indicator declared by a malicious MCP server, so the authorization server minted tokens the attacker could replay against a different MCP server | https://nvd.nist.gov/vuln/detail/CVE-2026-123272 |
-| CVE-2026-135432 | sdcb Chats | 11/23/2026 | Non-admin users could read other users' per-user MCP headers, including bearer tokens, and impersonate them to the downstream MCP server | https://nvd.nist.gov/vuln/detail/CVE-2026-135432 |
 
 ## Incidents and research
 
