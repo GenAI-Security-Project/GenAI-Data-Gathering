@@ -99,6 +99,8 @@ Preconditions: free-form query generation; a single privileged connection; no ro
 |---|---|---|---|---|
 | CVE-2024-8309 | LangChain GraphCypherQAChain | 10/29/2024 | Prompt injection made the model generate malicious Cypher queries, allowing unauthorized access or changes in Neo4j | https://nvd.nist.gov/vuln/detail/CVE-2024-8309 |
 | CVE-2024-7042 | LangChain.js GraphCypherQAChain | 10/29/2024 | Prompt injection led to query injection: data manipulation, exfiltration, deletion and cross-tenant access | https://nvd.nist.gov/vuln/detail/CVE-2024-7042 |
+| CVE-2026-130595 | SQLBot | 11/17/2026 | A key mismatch disabled the PostgreSQL dangerous-function denylist, so users could steer LLM-generated SQL to read or write files on the database host | https://nvd.nist.gov/vuln/detail/CVE-2026-130595 |
+| CVE-2026-134803 | DBHub | 11/22/2026 | MCP clients limited to read-only SQL could hide stacked write and DDL statements in misparsed quoted strings and change or drop data | https://nvd.nist.gov/vuln/detail/CVE-2026-134803 |
 
 ## Incidents and research
 
@@ -107,6 +109,7 @@ Preconditions: free-form query generation; a single privileged connection; no ro
 | Prompt-to-SQL (P2SQL) injections | Research | 08/03/2023 | Prompts to LangChain and LlamaIndex applications produced harmful SQL across seven LLMs | https://arxiv.org/abs/2308.01990 |
 | Text-to-SQL modules in commercial applications | Research | 11/28/2022 | The text-to-SQL modules of six commercial applications could be made to produce malicious SQL | https://arxiv.org/abs/2211.15363 |
 | TrojanSQL | Research | 12/06/2023 | A backdoor planted by poisoning makes a text-to-SQL model emit injected SQL when a trigger appears | https://aclanthology.org/2023.emnlp-main.264/ |
+| Excess authority in database MCP servers | Research | 11/26/2026 | Of 254 public database MCP servers, 81.5% requested more authority than their operations need and 18.1% exposed hardcoded credentials; adversarial context turned this into a destructive query | https://arxiv.org/abs/2611.35948 |
 
 ## Mappings
 

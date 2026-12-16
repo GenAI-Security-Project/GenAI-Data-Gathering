@@ -103,6 +103,9 @@ Preconditions: artifacts pulled without verification; unsigned artifacts accepte
 | CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
 | CVE-2025-24357 | vLLM | 01/27/2025 | Insecure loading of checkpoints from a model hub allowed remote code execution through a malicious model file | https://nvd.nist.gov/vuln/detail/CVE-2025-24357 |
+| CVE-2026-126974 | llama.cpp | 11/17/2026 | An integer overflow in GGUF parsing let a malicious model file run code when opened | https://nvd.nist.gov/vuln/detail/CVE-2026-126974 |
+| CVE-2026-130684 | vLLM | 11/18/2026 | A malicious model's config.json could redirect the served model and tokenizer to another local checkpoint, leaking its vocabulary and giving query access to private models | https://nvd.nist.gov/vuln/detail/CVE-2026-130684 |
+| CVE-2026-139989 | languagemodels | 11/30/2026 | A chat template in an attacker-controlled Hugging Face model repository ran commands through an unsandboxed Jinja2 environment | https://nvd.nist.gov/vuln/detail/CVE-2026-139989 |
 
 ## Incidents and research
 

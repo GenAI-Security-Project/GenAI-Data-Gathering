@@ -102,10 +102,14 @@ Preconditions: exposed or unauthenticated endpoints; client-side tenant filters 
 |---|---|---|---|---|
 | CVE-2024-3829 | Qdrant | 06/03/2024 | Arbitrary file upload, with possible remote code execution | https://nvd.nist.gov/vuln/detail/CVE-2024-3829 |
 | CVE-2024-3584 | Qdrant | 05/30/2024 | Path traversal through snapshot upload | https://nvd.nist.gov/vuln/detail/CVE-2024-3584 |
+| CVE-2026-59442 | Spring AI | 11/23/2026 | The Typesense vector store converter mistranslated grouped filters, so tenant or access-control filters could fail and return or delete documents outside their scope | https://nvd.nist.gov/vuln/detail/CVE-2026-59442 |
+| CVE-2026-126381 | n8n | 11/13/2026 | Unvalidated metadata filter keys in the OracleDB vector store node allowed SQL injection that read data the configured credential could reach | https://nvd.nist.gov/vuln/detail/CVE-2026-126381 |
 
 ## Incidents and research
 
-None recorded in v1.
+| Name | Type | Date | What it shows | Link |
+|---|---|---|---|---|
+| Geometric access control in RAG vector stores | Research | 11/10/2026 | Embedding transforms meant to enforce access policies in vector databases kept policies apart but did not keep the stored representations confidential | https://arxiv.org/abs/2611.14061 |
 
 ## Mappings
 

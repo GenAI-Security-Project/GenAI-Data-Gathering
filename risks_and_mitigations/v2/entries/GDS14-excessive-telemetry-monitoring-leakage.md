@@ -90,7 +90,11 @@ Preconditions: body-level logging on by default; broad search and export rights;
 
 ## Known CVEs and exploits
 
-None. This is a systemic pattern behind many token and secret leaks, where the observability platform was an easier path than the primary data store.
+| CVE | Product | Date | What it shows | Link |
+|---|---|---|---|---|
+| CVE-2026-135287 | LiteLLM Proxy | 11/23/2026 | Any API key holder could register a process-wide logging callback to an unconfigured observability integration and leak all users' prompts and responses | https://nvd.nist.gov/vuln/detail/CVE-2026-135287 |
+| CVE-2026-129157 | ragent | 11/13/2026 | Any logged-in user could page through all users' RAG traces, including questions, conversation IDs and per-step execution details | https://nvd.nist.gov/vuln/detail/CVE-2026-129157 |
+| CVE-2026-135747 | Apache IoTDB MCP Server | 11/24/2026 | The MCP server wrote the database connection password to its startup logs in plaintext | https://nvd.nist.gov/vuln/detail/CVE-2026-135747 |
 
 ## Incidents and research
 
