@@ -105,6 +105,7 @@ Preconditions: query access to the model or assistant; unredacted data in traini
 | CVE-2025-32711 | Microsoft 365 Copilot ("EchoLeak") | 06/11/2025 | A crafted email made the assistant send data from the user's context to an attacker, with no user action | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32711 |
 | CVE-2024-5184 | EmailGPT | 06/05/2024 | Direct prompt injection let a user take over the service logic | https://nvd.nist.gov/vuln/detail/CVE-2024-5184 |
 | CVE-2026-0612 | The Librarian | 01/16/2026 | The assistant's `web_fetch` tool leaked information and could proxy requests through the vendor's infrastructure | https://nvd.nist.gov/vuln/detail/CVE-2026-0612 |
+| CVE-2026-135614 | Amazon ECS MCP Server | 11/24/2026 | The troubleshooting tool failed to redact cleartext container environment values and secret references, which prompt injection could make the agent return | https://nvd.nist.gov/vuln/detail/CVE-2026-135614 |
 
 ## Incidents and research
 
@@ -113,6 +114,7 @@ Preconditions: query access to the model or assistant; unredacted data in traini
 | Markdown injection in Copilot Chat and Gemini | Research | 12/04/2025 | Rendered images can carry context data to an attacker's server | https://checkmarx.com/zero-post/exploiting-markdown-injection-in-ai-agents-microsoft-copilot-chat-and-google-gemini/ |
 | Image-rendering exfiltration in Sourcegraph Amp | Research | 08/17/2025 | The same channel in a coding agent; fixed by the vendor | https://embracethered.com/blog/posts/2025/amp-code-fixed-data-exfiltration-via-images |
 | Split-value leak in a streaming PII redactor (Mastra `PIIDetector`) | Research | 09/13/2026 | A redactor that checked streamed text with a fixed carry-over logged a redaction after the first part of the value had been sent; the fix holds text back | https://github.com/mastra-ai/mastra/issues/23783 |
+| ChatGPT Lockdown Mode bypass | Research | 11/05/2026 | A pop-up escape from the HTML preview sandbox let injected content send chat history and uploaded files to an outside server despite the anti-exfiltration mode; fixed by the vendor | https://research.checkpoint.com/2026/chatgpt-lockdown-mode-bypass-phishing-malware-delivery-and-silent-data-exfiltration/ |
 
 ## Mappings
 

@@ -95,7 +95,9 @@ Preconditions: validation that checks format only; import routines that follow s
 
 ## Incidents and research
 
-None recorded in v1.
+| Name | Type | Date | What it shows | Link |
+|---|---|---|---|---|
+| Office document extraction divergence | Research | 11/04/2026 | Text extractors used by LLM applications read content people cannot see and drop content they can, so a document that looks correct can feed the model different data | https://arxiv.org/abs/2611.05806 |
 
 ## Mappings
 

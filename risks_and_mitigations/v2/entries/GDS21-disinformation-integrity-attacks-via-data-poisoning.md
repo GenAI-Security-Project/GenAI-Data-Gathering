@@ -100,6 +100,9 @@ None. No specific CVE. Poisoning of crowdsourced datasets is a documented attack
 | Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
 | Grok retrieval incident | Incident | Not dated in v1 | A production retrieval-augmented system ingested externally introduced false information and presented it as authoritative | No link given in v1 |
+| Reranker-evading RAG poisoning (P3A) | Research | 11/30/2026 | Poisoned passages with about 1% character changes ranked highly even behind a reranker and kept their power to steer RAG answers | https://arxiv.org/abs/2611.41116 |
+| Image-only poisoning of multimodal RAG (FAIRP) | Research | 11/29/2026 | Perturbed images added to a knowledge base won retrieval and turned correct answers into wrong ones without changing existing records or models | https://arxiv.org/abs/2611.39866 |
+| Provenance laundering | Research | 11/29/2026 | Some LLMs judged several AI-generated derivatives of one item as independent sources, giving false information apparent corroboration | https://arxiv.org/abs/2612.00061 |
 
 ## Mappings
 

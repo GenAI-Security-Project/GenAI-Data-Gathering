@@ -96,6 +96,8 @@ No privileged backend access is needed.
 | CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
 | CVE-2025-6515 | oatpp-mcp | 10/20/2025 | The MCP endpoint returned an instance pointer as the session ID, which is neither unique nor cryptographically secure | https://nvd.nist.gov/vuln/detail/CVE-2025-6515 |
+| CVE-2026-137477 | vLLM | 11/26/2026 | Under async scheduling with pipeline parallelism, stale tokens from an earlier request in the same batch slot reached the model, exposing one user's context in another user's response | https://nvd.nist.gov/vuln/detail/CVE-2026-137477 |
+| CVE-2026-125325 | pgEdge RAG Server | 11/10/2026 | A keyword index shared across concurrent requests let one query search a corpus filled under another request's filter, returning other tenants' documents | https://nvd.nist.gov/vuln/detail/CVE-2026-125325 |
 
 ## Incidents and research
 
@@ -104,6 +106,7 @@ No privileged backend access is needed.
 | ChatGPT conversation title exposure | Incident | 03/24/2023 | A shared cache bug showed users' conversation titles to other users | https://openai.com/index/march-20-chatgpt-outage/ |
 | Prompt leakage through cache sharing | Research | 02/24/2025 | Shared key-value caches in multi-tenant serving leak prompts through a side channel | https://www.ndss-symposium.org/ndss-paper/i-know-what-you-asked-prompt-leakage-via-kv-cache-sharing-in-multi-tenant-llm-serving/ |
 | Memory injection attacks on agents | Research | 12/02/2025 | Agent memory can be manipulated through query-only interaction | https://neurips.cc/virtual/2025/loc/san-diego/poster/118152 |
+| KV cache management bugs in LLM serving | Research | 11/04/2026 | An analysis of 67 KV cache bugs in three serving engines found failures that silently leak one user's prompts and outputs to another, including one in a production service | https://arxiv.org/abs/2611.06138 |
 
 ## Mappings
 

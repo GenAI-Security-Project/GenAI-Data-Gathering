@@ -99,7 +99,11 @@ None. No canonical CVE exists for this risk.
 
 ## Incidents and research
 
-None recorded in v1.
+| Name | Type | Date | What it shows | Link |
+|---|---|---|---|---|
+| Embedding inversion on commercial models | Research | 11/03/2026 | Source text was reconstructed from commercial embedding vectors, with exact matches for 47.4% of short health-related instructions in the best case | https://arxiv.org/abs/2611.05716 |
+| Temporal membership inference | Research | 11/04/2026 | A black-box attack on continually updated models inferred whether and when a sample entered training | https://arxiv.org/abs/2611.05781 |
+| Frequency-conditioned extraction from fine-tuned models | Research | 11/23/2026 | Email addresses and phone numbers repeated in fine-tuning data became extractable after model-dependent repetition counts; gradient clipping delayed but did not prevent it | https://arxiv.org/abs/2611.31581 |
 
 ## Mappings
 
