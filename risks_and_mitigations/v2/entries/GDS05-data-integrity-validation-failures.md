@@ -10,7 +10,7 @@
 | v1 reference | DSGAI05 |
 | Data assets affected | Source data, Derived data, Model artifacts |
 | Lifecycle stage | Training and fine-tuning, Retrieval (RAG) |
-| Property at risk | Integrity, Availability |
+| Property at risk | Integrity, Confidentiality |
 | Loss types | Data and model restoration, Breach response costs |
 | Scope | Build |
 | Owning roles | Data and ML engineering, Security |
@@ -67,23 +67,25 @@ Preconditions: validation that checks format only; import routines that follow s
 
 | ID | Control | Scope | Owner | Verification |
 |---|---|---|---|---|
-| GDS05-T1-01 | **Schema enforcement:** Enforce strict schema contracts at every ingestion boundary and block ingestion on validation failure. | Build | Data and ML engineering | A payload that breaks the schema is rejected, not partially loaded |
+| GDS05-T1-01 | **Schema enforcement:** Enforce strict schema contracts at every ingestion boundary and pipeline stage, and block ingestion on validation failure. | Build | Data and ML engineering | A payload that breaks the schema is rejected, not partially loaded |
 | GDS05-T1-02 | **Hardened import paths:** Refuse symlinks, sanitize paths and validate archive contents against an allow-list in all snapshot and backup imports. | Build | Data and ML engineering | A test archive with a traversal path is refused |
 | GDS05-T1-03 | **Non-root services and read-only mounts:** Run AI infrastructure components as non-root with minimal filesystem write scope. | Build | Security | Service accounts cannot write outside their designated directories |
+| GDS05-T1-04 | **Dedicated import identity and network isolation:** Give snapshot and import endpoints their own identity, restrict them to allow-listed sources and keep them off networks untrusted users can reach. | Build | Security | A retrieval or indexing identity cannot call the import endpoint, and it is unreachable from an untrusted network |
 
 ### Tier 2 (Hardening)
 
 | ID | Control | Scope | Owner | Verification |
 |---|---|---|---|---|
-| GDS05-T2-01 | **Cryptographic integrity verification:** Require signed artifacts and checksum verification on every import and promotion. | Build | Security | An unsigned import is rejected |
+| GDS05-T2-01 | **Cryptographic integrity verification:** Require signed datasets, snapshots and checkpoints, with checksum verification on every import and promotion. | Build | Security | An unsigned dataset or snapshot is rejected |
 | GDS05-T2-02 | **Semantic validation:** Check incoming payloads against expected distributions and block those that are structurally valid but anomalous. | Build | Data and ML engineering | A seeded batch of extreme outliers is blocked |
 | GDS05-T2-03 | **Containerized import routines:** Run import and restore operations in isolated containers with no host filesystem write access beyond the target. | Build | Data and ML engineering | An import process cannot write to host configuration paths |
+| GDS05-T2-04 | **Import monitoring:** Rate-limit import and restore endpoints and alert on unusual import activity, such as a sudden burst. | Build | Security | A test burst of imports is throttled and raises an alert |
 
 ### Tier 3 (Advanced)
 
 | ID | Control | Scope | Owner | Verification |
 |---|---|---|---|---|
-| GDS05-T3-01 | **Ingestion anomaly detection:** Apply automated statistical and semantic anomaly detection to incoming datasets, and quarantine outlier batches before training or indexing. | Build | Data and ML engineering | Quarantine log shows flagged batches held before promotion |
+| GDS05-T3-01 | **Ingestion anomaly detection:** Apply automated statistical and semantic anomaly detection to incoming datasets, and quarantine outlier batches and imported indexes before training, indexing or going live. | Build | Data and ML engineering | Quarantine log shows flagged batches and imported indexes held before promotion |
 | GDS05-T3-02 | **Mandatory access controls:** Apply SELinux or AppArmor profiles to vector store, model registry and feature store processes. | Build | Security | Profiles are enforced on every production host |
 
 ## Known CVEs and exploits
@@ -91,7 +93,7 @@ Preconditions: validation that checks format only; import routines that follow s
 | CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
 | CVE-2024-3584 | Qdrant | 05/30/2024 | Path traversal in snapshot upload allowed arbitrary file write on the host | https://nvd.nist.gov/vuln/detail/CVE-2024-3584 |
-| CVE-2024-3829 | Qdrant | 06/03/2024 | A related arbitrary file write in snapshot handling | https://nvd.nist.gov/vuln/detail/CVE-2024-3829 |
+| CVE-2024-3829 | Qdrant | 06/03/2024 | Symlinks in a snapshot allowed arbitrary file read and write on the host during recovery | https://nvd.nist.gov/vuln/detail/CVE-2024-3829 |
 
 ## Incidents and research
 
@@ -103,7 +105,7 @@ Preconditions: validation that checks format only; import routines that follow s
 
 | Framework | Codes |
 |---|---|
-| Related entries in this document | GDS04, GDS13, GDS17 |
+| Related entries in this document | GDS04, GDS13, GDS17, GDS21 |
 | OWASP Top 10 for LLM Applications | LLM05:2026, LLM09:2026 |
 | OWASP Top 10 for Agentic Applications | None |
 | Regulations and standards | None specific |
@@ -112,6 +114,7 @@ Preconditions: validation that checks format only; import routines that follow s
 
 1. National Vulnerability Database, "CVE-2024-3584". https://nvd.nist.gov/vuln/detail/CVE-2024-3584
 2. National Vulnerability Database, "CVE-2024-3829". https://nvd.nist.gov/vuln/detail/CVE-2024-3829
+3. Penghui Li, "When File Ingestion Misleads Language Models: Measuring and Mitigating Divergences in Office Documents", 2026. https://arxiv.org/abs/2611.05806
 ---
 
 ## Conversion notes (delete before publishing)
