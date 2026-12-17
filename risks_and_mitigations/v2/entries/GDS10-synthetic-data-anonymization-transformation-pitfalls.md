@@ -95,10 +95,10 @@ None. These are privacy-design and ML architecture failures, not software vulner
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| Netflix Prize de-anonymization | Research | 2006 | A nominally anonymous dataset was re-identified by linking to public data | https://arxiv.org/abs/cs/0610105 |
-| Membership inference against synthetic health data | Research | Not dated in v1 | People with distinctive records can be identified in partially synthetic data | https://pubmed.ncbi.nlm.nih.gov/34920126/ |
+| Netflix Prize de-anonymization | Research | 10/18/2006 | A nominally anonymous dataset was re-identified by linking to public data | https://arxiv.org/abs/cs/0610105 |
+| Membership inference against synthetic health data | Research | 12/14/2021 | People with distinctive records can be identified in partially synthetic data | https://pubmed.ncbi.nlm.nih.gov/34920126/ |
 
 ## Mappings
 

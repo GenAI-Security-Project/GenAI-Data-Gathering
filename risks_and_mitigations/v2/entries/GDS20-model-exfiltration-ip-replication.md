@@ -91,10 +91,10 @@ None. Model extraction through an API is abuse of legitimate access, not a softw
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
 | Reasoning trace coercion campaigns | Incident | 2026 | Observed campaigns, including by researchers and private companies, to capture proprietary model reasoning | No link given in v1 |
-| Distillation campaigns detected by Anthropic | Incident | Not dated in v1 | Large-scale query campaigns used to extract model capabilities for distillation | https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks |
+| Distillation campaigns detected by Anthropic | Incident | 02/23/2026 | Large-scale query campaigns used to extract model capabilities for distillation | https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks |
 
 ## Mappings
 

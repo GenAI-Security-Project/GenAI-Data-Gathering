@@ -84,7 +84,7 @@ Preconditions: unapproved tools reachable from corporate devices; no approved al
 | ID | Control | Scope | Owner | Verification |
 |---|---|---|---|---|
 | GDS03-T2-01 | **Governed enterprise alternatives:** Provide secure, logged, region-pinned AI tools so staff have less reason to use shadow ones. | Both | Security | Use of approved tools rises while blocked attempts fall |
-| GDS03-T2-02 | **Data minimization at the boundary:** Send external models only the data the task needs, tokenized or anonymized where feasible. | Build | Data and ML engineering | Sampled outbound requests contain only necessary or tokenized fields |
+| GDS03-T2-02 | **Data minimization at the boundary:** Send external models only the data the task needs, tokenized on the client or anonymized where feasible. | Build | Data and ML engineering | Sampled outbound requests contain only necessary or tokenized fields |
 | GDS03-T2-03 | **SaaS security maturity assessments:** Assess the whole stack hosting the model: cloud region, access controls, incident history and sub-processors. | Both | Procurement | Assessment on file for each approved AI vendor |
 | GDS03-T2-04 | **Posture and endpoint monitoring:** Apply data security posture management and endpoint detection to internally hosted models adopted outside governance. | Buy | Security | An unregistered model host in a test deployment is detected |
 
@@ -101,7 +101,9 @@ None. This is a governance and behaviour risk, seen repeatedly in public inciden
 
 ## Incidents and research
 
-None recorded in v1.
+| Name | Type | Date | What it shows | Link |
+|---|---|---|---|---|
+| Samsung Electronics ChatGPT source-code and transcript leaks | Incident | 03/30/2023 | Engineers pasted proprietary semiconductor source code and internal meeting notes into a public chatbot within weeks of being permitted to use it, prompting an enterprise-wide ban on consumer GenAI tools | https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/ |
 
 ## Mappings
 
@@ -119,6 +121,7 @@ None recorded in v1.
 3. SoSafe, "How leaders can govern Shadow AI". https://sosafe-awareness.com/blog/shadow-ai-risks-culture-safe-ai-use/
 4. GDT, "Why you need to address Shadow AI, and how to get started". https://gdt.com/blog/why-you-need-to-address-shadow-ai-and-how-to-get-started/
 5. BDO, "Shadow AI: The Next Generation of Shadow IT". No link given in v1.
+6. TechCrunch, "Samsung bans use of generative AI tools like ChatGPT after April internal data leak", May 2023. https://techcrunch.com/2023/05/02/samsung-bans-use-of-generative-ai-tools-like-chatgpt-after-april-internal-data-leak/
 ---
 
 ## Conversion notes (delete before publishing)
