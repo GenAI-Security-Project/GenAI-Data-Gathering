@@ -1,0 +1,15 @@
+blank_issues_enabled: true
+contact_links:
+  - name: DSGAI Scanner issues
+    url: https://github.com/GenAI-Security-Project/dsgai/issues
+    about: >-
+      The DSGAI scanner now lives in its own repository. File bugs, false positives,
+      false negatives, and rule proposals there.
+  # TODO(maintainer): replace the OWASP Slack invite URL below with the direct
+  # invite link to the initiative's channel (e.g. #genai-data-security) once known.
+  - name: OWASP GenAI Slack (DSGAI scanner discussion)
+    url: https://owasp.org/slack/invite
+    about: >-
+      Questions, scan reports, or general discussion? Join the OWASP Slack and find
+      the GenAI Data Security Initiative channel. For wrong scanner results, please
+      still file a false-positive / false-negative issue in the dsgai repo so it becomes a test case.

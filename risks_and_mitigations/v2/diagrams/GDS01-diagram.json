@@ -1,0 +1,48 @@
+{
+  "code": "GDS01:2027",
+  "name": "Sensitive Data Leakage",
+  "description": "Source data is ingested, trained into the model and embedded into the vector index. Sensitive data leaks when it is ingested unredacted, memorized by the model, retrieved without an access check, and returned in the output to a user or an attacker.",
+  "stages": {
+    "UP": [
+      {"id": "SRC"},
+      {"id": "UPL"},
+      {"id": "PRM"}
+    ],
+    "PREP": [
+      {"id": "ING", "risks": ["R1"]},
+      {"id": "TRN"},
+      {"id": "EMB"}
+    ],
+    "CORE": [
+      {"id": "MDL", "risks": ["R2"], "affected": true},
+      {"id": "VDB", "affected": true},
+      {"id": "CTX", "risks": ["R3"]},
+      {"id": "INF"}
+    ],
+    "DOWN": [
+      {"id": "OUT", "risks": ["R4", "R5"], "affected": true},
+      {"id": "USR"},
+      {"id": "ATK"}
+    ]
+  },
+  "exhaust": ["LOG"],
+  "actors": [
+    {"label": "Ordinary users", "text": "Normal questions return overshared data; no attack needed"},
+    {"label": "Opportunistic users", "text": "Enumeration and high-recall prompts"},
+    {"label": "Targeted attackers", "text": "Systematic extraction and planted instructions", "threat": true}
+  ],
+  "risks": [
+    {"id": "R1", "text": "Overshared or unredacted data is ingested", "controls": ["T1-01", "T1-02"]},
+    {"id": "R2", "text": "The model memorizes sensitive records", "controls": ["T1-02", "T3-02"]},
+    {"id": "R3", "text": "Retrieval returns passages the user may not see", "controls": ["T1-03"]},
+    {"id": "R4", "text": "The reply discloses another person's data or a secret", "controls": ["T1-04"]},
+    {"id": "R5", "text": "Injected instructions send data to an outside address", "controls": ["T2-02"]}
+  ],
+  "glance": {
+    "Property at risk": "Confidentiality, Compliance",
+    "Primary loss types": "Privacy liability, Regulatory fines and penalties, Breach response costs",
+    "Data assets": "Source data, Derived data, Model artifacts, Runtime data",
+    "Scope": "Buy and Build",
+    "Owning roles": "Security, Data and ML engineering, Privacy and legal"
+  }
+}

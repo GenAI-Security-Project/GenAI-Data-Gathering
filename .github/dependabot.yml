@@ -1,0 +1,82 @@
+# Dependabot configuration for GenAI-Data-Security-Initiative
+# Docs: https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+#
+  # Notes:
+  # - Security updates run automatically and are NOT controlled by this file
+  #   (see: Settings -> Code security -> Dependabot security updates).
+  # - Only enable an ecosystem block once a manifest for it exists in the repo,
+  #   otherwise Dependabot will surface an error on every run.
+
+  version: 2
+
+  updates:
+    # ----- GitHub Actions used by workflows in .github/workflows -----
+    - package-ecosystem: "github-actions"
+      directory: "/"
+      schedule:
+        interval: "weekly"
+        day: "monday"
+        time: "06:00"
+        timezone: "Etc/UTC"
+      open-pull-requests-limit: 5
+      labels:
+        - "dependencies"
+        - "github-actions"
+        - "security"
+      commit-message:
+        prefix: "ci"
+        prefix-development: "ci"
+        include: "scope"
+      reviewers:
+        - "GenAI-Security-Project/maintainers"
+      groups:
+        actions-minor-and-patch:
+          applies-to: version-updates
+          update-types:
+            - "minor"
+            - "patch"
+        actions-security:
+          applies-to: security-updates
+          patterns:
+            - "*"
+
+    # ----- Python tooling in data_validation/ (hash-pinned locks) -----
+    # The requirements*.txt locks are generated from requirements*.in by
+    # data_validation/update_locks.py; Dependabot bumps pins and hashes.
+    - package-ecosystem: "pip"
+      directory: "/data_validation"
+      schedule:
+        interval: "weekly"
+        day: "monday"
+        time: "06:00"
+        timezone: "Etc/UTC"
+      open-pull-requests-limit: 5
+      labels:
+        - "dependencies"
+        - "python"
+      commit-message:
+        prefix: "deps"
+        include: "scope"
+      groups:
+        python-minor-and-patch:
+          applies-to: version-updates
+          update-types:
+            - "minor"
+            - "patch"
+
+    # ----- Uncomment if/when a Dockerfile is added -----
+    # - package-ecosystem: "docker"
+    #   directory: "/"
+    #   schedule:
+    #     interval: "weekly"
+    #     day: "monday"
+    #     time: "06:00"
+    #     timezone: "Etc/UTC"
+    #   open-pull-requests-limit: 5
+    #   labels:
+    #     - "dependencies"
+    #     - "docker"
+    #     - "security"
+    #   commit-message:
+    #     prefix: "deps"
+    #     include: "scope"

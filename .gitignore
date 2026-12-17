@@ -1,0 +1,19 @@
+.DS_Store
+*.swp
+*.swo
+*~
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+venv/
+.venv/
+
+# DSGAI scanner generated artifacts
+DSGAI-scan.json
+DSGAI-scan.sarif
+DSGAI-filemap.json
+dsgai-baseline.json
+dsgai-reports/
+

@@ -1,0 +1,69 @@
+# Blocks PRs that introduce known-vulnerable, license-incompatible, or
+  # malware-flagged dependencies before they reach main.
+  # Docs: https://github.com/actions/dependency-review-action
+
+  name: Dependency Review
+
+  on:
+    pull_request:
+      branches: [ "main" ]
+    merge_group:
+
+  # Cancel superseded runs on the same PR to save minutes.
+  concurrency:
+    group: ${{ github.workflow }}-${{ github.ref }}
+    cancel-in-progress: true
+
+  # Least-privilege: read code, comment on PRs, nothing else.
+  permissions:
+    contents: read
+    pull-requests: write
+
+  jobs:
+    dependency-review:
+      name: Scan PR for vulnerable / disallowed dependencies
+      runs-on: ubuntu-latest
+      timeout-minutes: 10
+      steps:
+        - name: Harden runner
+          uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+          with:
+            egress-policy: audit
+
+        - name: Checkout
+          uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+          with:
+            persist-credentials: false
+
+        - name: Dependency Review
+          uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
+          with:
+            # Block on Moderate+; raise to "high" only if you get noisy results.
+            fail-on-severity: moderate
+            comment-summary-in-pr: on-failure
+            # OSI-approved permissive licenses; tighten/loosen to match policy.
+            allow-licenses: >-
+              Apache-2.0,
+              BSD-2-Clause,
+              BSD-3-Clause,
+              ISC,
+              MIT,
+              MPL-2.0,
+              CC-BY-4.0,
+              CC0-1.0,
+              Unlicense,
+              PSF-2.0,
+              Python-2.0,
+              CNRI-Python
+            # GitHub's licence detection adds a spurious GPL-1.0-or-later term
+            # for these two (it reads the PSF licence history and a bundled
+            # grammar note); their declared licences are PSF-2.0 and MIT.
+            allow-dependencies-licenses: >-
+              pkg:pypi/typing-extensions,
+              pkg:pypi/rfc3987-syntax
+            # Block dependencies with active GitHub Security Advisories
+            # in the npm/PyPI/Maven/etc. ecosystems regardless of severity.
+            vulnerability-check: true
+            license-check: true
+            # Optional: warn (not fail) on these so they show in the PR summary.
+            warn-only: false
