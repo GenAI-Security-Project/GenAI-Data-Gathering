@@ -96,7 +96,10 @@ None. This is a design and governance issue. Public discussion of GenAI privacy 
 
 ## Incidents and research
 
-None recorded in v1.
+| Name | Type | Date | What it shows | Link |
+|---|---|---|---|---|
+| AI vendor breach exposing Notion AI chat transcripts | Incident | 11/09/2026 | An intrusion at an outside inference vendor exposed AI chat transcripts, mostly unattributable, from fewer than 1% of workspaces; users were told to rotate any credentials they had pasted into chats | https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor-nov9 |
+| Inference provider data incidents on a model router | Incident | 11/22/2026 | A model router removed three inference providers and pulled 125 endpoints from zero-retention routing after findings that providers' data was compromised or their data policies were not upheld | https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/ |
 
 ## Mappings
 

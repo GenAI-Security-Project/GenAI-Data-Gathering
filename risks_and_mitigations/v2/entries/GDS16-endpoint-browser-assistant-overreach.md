@@ -91,17 +91,20 @@ Preconditions: assistants running with the user's sessions and permissions; read
 
 ## Known CVEs and exploits
 
-| CVE | Product | Year | What it shows | Link |
+| CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
-| CVE-2025-54794 | Claude Code | 2025 | A path restriction bypass allowed access to files outside the permitted directory | https://nvd.nist.gov/vuln/detail/CVE-2025-54794 |
-| CVE-2026-22708 | Cursor | 2026 | Shell built-ins bypassed the terminal allow-list, allowing arbitrary code execution | https://nvd.nist.gov/vuln/detail/CVE-2026-22708 |
+| CVE-2025-54794 | Claude Code | 08/05/2025 | A path restriction bypass allowed access to files outside the permitted directory | https://nvd.nist.gov/vuln/detail/CVE-2025-54794 |
+| CVE-2026-22708 | Cursor | 01/14/2026 | Shell built-ins bypassed the terminal allow-list, allowing arbitrary code execution | https://nvd.nist.gov/vuln/detail/CVE-2026-22708 |
+| CVE-2026-123139 | Opera Neon | 11/12/2026 | A malicious extension could send commands through the browser's MCP Hub to its built-in agent extension and take control of the AI browser | https://nvd.nist.gov/vuln/detail/CVE-2026-123139 |
+| CVE-2026-136452 | browser-use | 11/24/2026 | A URL parser mismatch let prompt-injected navigation bypass the agent's domain and IP allow-lists, reaching private addresses or arbitrary hosts | https://nvd.nist.gov/vuln/detail/CVE-2026-136452 |
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| HashJack | Research | Not dated in v1 | Instructions hidden in URL fragments can command AI browsers | https://www.techradar.com/pro/thats-not-very-trendy-of-them-ai-browsers-can-be-hacked-with-a-simple-hashtag-experts-warn |
-| AI browser extension hijacking | Research | Not dated in v1 | Extensions hijacked through hidden instructions or malicious updates, enabling exfiltration and account takeover | https://www.darkreading.com/cyber-risk/ai-browser-extensions-security-battleground |
+| HashJack | Research | 11/25/2025 | Instructions hidden in URL fragments can command AI browsers | https://www.techradar.com/pro/thats-not-very-trendy-of-them-ai-browsers-can-be-hacked-with-a-simple-hashtag-experts-warn |
+| AI browser extension hijacking | Research | 11/03/2025 | Extensions hijacked through hidden instructions or malicious updates, enabling exfiltration and account takeover | https://www.darkreading.com/cyber-risk/ai-browser-extensions-security-battleground |
+| Hidden AI-directed text on GitHub | Research | 11/21/2026 | A scan of about 145 million GitHub items found 2,281 cases of text hidden from human readers but read in full by coding agents | https://arxiv.org/abs/2611.28763 |
 
 ## Mappings
 

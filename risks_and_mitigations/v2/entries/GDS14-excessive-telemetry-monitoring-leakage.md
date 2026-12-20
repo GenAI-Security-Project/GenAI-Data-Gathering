@@ -68,7 +68,7 @@ Preconditions: body-level logging on by default; broad search and export rights;
 
 | ID | Control | Scope | Owner | Verification |
 |---|---|---|---|---|
-| GDS14-T1-01 | **Least logging by default:** Disable body-level logging by default, log prompts, responses and tool outputs at metadata level, and redact credentials, tokens, system prompts and personal data before any write. | Build | Data and ML engineering | Sampled logs contain no prompt bodies or credentials |
+| GDS14-T1-01 | **Least logging by default:** Disable body-level logging by default, log prompts, responses and tool outputs at metadata level, and redact credentials, tokens, system prompts and personal data before any write. | Build | Data and ML engineering | With default settings, run a test request with distinct synthetic markers in the prompt, response, and tool output, plus a dummy credential. Confirm the corresponding exported logs and traces contain expected operational metadata and none of the markers or the dummy credential. |
 | GDS14-T1-02 | **Hardened observability access:** Enforce role or attribute-based access on logging, tracing and monitoring platforms, and restrict bulk export and cross-session search to named approvers. | Both | Security | Only named approvers hold export rights in an access review |
 | GDS14-T1-03 | **Retention aligned to source systems:** Keep log and trace retention no longer than that of the systems observed, with automated purge. | Build | Data and ML engineering | No log is older than the retention limit of its source |
 | GDS14-T1-04 | **Third-party observability vendor controls:** Hold external log analytics and monitoring services to the standard of primary data processors: agreements, residency and sub-processor disclosure. | Buy | Procurement | Data processing agreement on file for each observability vendor |
@@ -90,13 +90,17 @@ Preconditions: body-level logging on by default; broad search and export rights;
 
 ## Known CVEs and exploits
 
-None. This is a systemic pattern behind many token and secret leaks, where the observability platform was an easier path than the primary data store.
+| CVE | Product | Date | What it shows | Link |
+|---|---|---|---|---|
+| CVE-2026-135287 | LiteLLM Proxy | 11/23/2026 | Any API key holder could register a process-wide logging callback to an unconfigured observability integration and leak all users' prompts and responses | https://nvd.nist.gov/vuln/detail/CVE-2026-135287 |
+| CVE-2026-135747 | Apache IoTDB MCP Server | 11/24/2026 | The MCP server wrote the database connection password to its startup logs in plaintext | https://nvd.nist.gov/vuln/detail/CVE-2026-135747 |
 
 ## Incidents and research
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| Mixpanel incident disclosed by OpenAI | Incident | 2025 | A third-party analytics provider became the point of exposure | https://openai.com/index/mixpanel-incident/ |
+| Mixpanel incident disclosed by OpenAI | Incident | 11/26/2025 | A third-party analytics provider became the point of exposure | https://openai.com/index/mixpanel-incident/ |
+| GMI Cloud inference logging incident | Incident | 11/24/2026 | Keeping prompt and response content for diagnostics creates another place where sensitive AI data can be exposed. GMI Cloud confirmed unauthorized access to its logging system and reported that stored prompts and responses may have been exposed. | https://www.gmicloud.ai/en/blog/security-incident-affecting-gmi-cloud-endpoints-on-openrouter |
 
 ## Mappings
 
@@ -110,9 +114,9 @@ None. This is a systemic pattern behind many token and secret leaks, where the o
 ## References
 
 1. OpenAI, "What to know about a recent Mixpanel security incident", 2025. https://openai.com/index/mixpanel-incident/
-2. Datadog, "LLM Observability" documentation. https://docs.datadoghq.com/llm_observability/
+2. OpenTelemetry, "GenAI semantic attribute registry," entries for input messages, output messages, and tool-call arguments and results. https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/registry/README.md
 3. OpenTelemetry, "Semantic conventions for GenAI client inference spans," prompt name, version, and opt-in template variables. https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/registry/spans/gen_ai.client.inference.md
-4. Datadog, "LLM Observability" product page. https://www.datadoghq.com/product/llm-observability/
+4. OpenTelemetry, "Semantic conventions for generative AI spans," section "Capturing instructions, inputs, and outputs." https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#capturing-instructions-inputs-and-outputs
 ---
 
 ## Conversion notes (delete before publishing)

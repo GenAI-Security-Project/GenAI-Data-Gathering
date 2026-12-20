@@ -130,19 +130,19 @@ Verification: how a team or auditor confirms the control is working.
 
 ## Known CVEs and exploits
 
-<!-- Maximum 5. Real CVE IDs only, each checked against the CVE record. If there are none, write "None" and one line explaining why. -->
+<!-- Maximum 5. Real CVE IDs only, each checked against the CVE record. If there are none, write "None" and one line explaining why. Date: the day the CVE record was published, as MM/DD/YYYY. -->
 
-| CVE | Product | Year | What it shows | Link |
+| CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
-| [CVE-YYYY-NNNNN] | [Product] | [Year] | [One line] | [URL] |
+| [CVE-YYYY-NNNNN] | [Product] | [MM/DD/YYYY] | [One line] | [URL] |
 
 ## Incidents and research
 
-<!-- Maximum 5. Public incidents, disclosures and published research that are not CVEs. -->
+<!-- Maximum 5. Public incidents, disclosures and published research that are not CVEs. Date: the day the incident was first publicly reported or the research was published, as MM/DD/YYYY. -->
 
-| Name | Type | Year | What it shows | Link |
+| Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
-| [Name] | [Incident / Research] | [Year] | [One line] | [URL] |
+| [Name] | [Incident / Research] | [MM/DD/YYYY] | [One line] | [URL] |
 
 ## Mappings
 
