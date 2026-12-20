@@ -30,7 +30,7 @@ language,abc,Ambala Ayta,false
 language,abd,Manide,false
 language,abe,Western Abnaki,false
 language,abf,Abai Sungai,false
-language,abg,Abaga,false
+language,abg,Wagama,false
 language,abh,Tajiki Arabic,false
 language,abi,Abidji,false
 language,abj,Aka-Bea,false
@@ -404,7 +404,7 @@ language,ass,Ipulo,false
 language,ast,Asturian,false
 language,asu,Tocantins Asurini,false
 language,asv,Asoa,false
-language,asw,Australian Aborigines Sign Language,false
+language,asw,Australian Indigenous Sign Languages,false
 language,asx,Muratayak,false
 language,asy,Yaosakor Asmat,false
 language,asz,As,false
@@ -412,7 +412,7 @@ language,ata,Pele-Ata,false
 language,atb,Zaiwa,false
 language,atc,Atsahuaca,false
 language,atd,Ata Manobo,false
-language,ate,Atemble,false
+language,ate,Mand,false
 language,atg,Ivbie North-Okpela-Arhe,false
 language,ath,Athapascan languages,false
 language,ati,Attié,false
@@ -1622,7 +1622,7 @@ language,dga,Southern Dagaare,false
 language,dgb,Bunoge Dogon,false
 language,dgc,Casiguran Dumagat Agta,false
 language,dgd,Dagaari Dioula,false
-language,dge,Degenan,false
+language,dge,Degenang,false
 language,dgg,Doga,false
 language,dgh,Dghwede,false
 language,dgi,Northern Dagara,false
@@ -2029,6 +2029,7 @@ language,fit,Tornedalen Finnish,false
 language,fiu,Finno-Ugrian languages,false
 language,fiw,Fiwaga,false
 language,fj,Fijian,false
+language,fjs,Fiji Sign Language,false
 language,fkk,Kirya-Konzəl,false
 language,fkv,Kven Finnish,false
 language,fla,Kalispel-Pend d'Oreille,false
@@ -2813,7 +2814,7 @@ language,itw,Ito,false
 language,itx,Itik,false
 language,ity,Moyadan Itneg,false
 language,itz,Itzá,false
-language,iu,Inuktitut,false
+language,iu,Canadian Inuktut,false
 language,ium,Iu Mien,false
 language,ivb,Ibatan,false
 language,ivv,Ivatan,false
@@ -3354,7 +3355,7 @@ language,kov,Kudu-Camo,false
 language,kow,Kugama,false
 language,kox,Coxima,true
 language,koy,Koyukon,false
-language,koz,Korak,false
+language,koz,Amako,false
 language,kpa,Kutto,false
 language,kpb,Mullu Kurumba,false
 language,kpc,Curripaco,false
@@ -3871,7 +3872,7 @@ language,lnh,Lanoh,false
 language,lni,Daantanai',false
 language,lnj,Leningitij,false
 language,lnl,South Central Banda,false
-language,lnm,Langam,false
+language,lnm,Pondi,false
 language,lnn,Lorediakarkar,false
 language,lno,Lango (South Sudan),true
 language,lns,Lamnso',false
@@ -4169,7 +4170,7 @@ language,mgp,Magar,false
 language,mgq,Malila,false
 language,mgr,Mambwe-Lungu,false
 language,mgs,Manda (Tanzania),false
-language,mgt,Mongol,false
+language,mgt,Mwakai,false
 language,mgu,Mailu,false
 language,mgv,Matengo,false
 language,mgw,Matumbi,false
@@ -5603,10 +5604,10 @@ language,pox,Polabian,false
 language,poy,Pogolo,false
 language,poz,Malayo-Polynesian languages,false
 language,ppa,Pao,true
-language,ppe,Papi,false
+language,ppe,Baiyamo,false
 language,ppi,Paipai,false
-language,ppk,Uma,false
-language,ppl,Pipil,false
+language,ppk,Uma (Indonesia),false
+language,ppl,Central American Nawat,false
 language,ppm,Papuma,false
 language,ppn,Papapana,false
 language,ppo,Folopa,false
@@ -5892,7 +5893,7 @@ language,roa,Romance languages,false
 language,rob,Tae',false
 language,roc,Cacgia Roglai,false
 language,rod,Rogo,false
-language,roe,Ronji,false
+language,roe,Uma (Papua New Guinea),false
 language,rof,Rombo,false
 language,rog,Northern Roglai,false
 language,rol,Romblomanon,false
@@ -6059,7 +6060,7 @@ language,sek,Sekani,false
 language,sel,Selkup,false
 language,sem,Semitic languages,false
 language,sen,Nanerigé Sénoufo,false
-language,seo,Suarmin,false
+language,seo,Asaba,false
 language,sep,Sìcìté Sénoufo,false
 language,seq,Senara Sénoufo,false
 language,ser,Serrano,false
@@ -6357,7 +6358,7 @@ language,ssf,Thao,false
 language,ssg,Seimat,false
 language,ssh,Shihhi Arabic,false
 language,ssi,Sansi,false
-language,ssj,Sausi,false
+language,ssj,Wia,false
 language,ssk,Sunam,false
 language,ssl,Western Sisaala,false
 language,ssm,Semnam,false
@@ -7094,7 +7095,7 @@ language,ull,Ullatan,false
 language,ulm,Ulumanda',false
 language,uln,Unserdeutsch,false
 language,ulu,Uma' Lung,false
-language,ulw,Ulwa,false
+language,ulw,Ulwa (Nicaragua),false
 language,uly,Buli,false
 language,uma,Umatilla,false
 language,umb,Umbundu,false
@@ -7132,7 +7133,7 @@ language,urb,Urubú-Kaapor,false
 language,urc,Urningangg,false
 language,ure,Uru,false
 language,urf,Uradhi,false
-language,urg,Urigina,false
+language,urg,Kobuka,false
 language,urh,Urhobo,false
 language,uri,Urim,false
 language,urj,Uralic languages,false
@@ -7608,6 +7609,7 @@ language,xip,Xipináwa,true
 language,xir,Xiriâna,false
 language,xis,Kisan,false
 language,xiv,Indus Valley Language,false
+language,xiw,Shiwa,false
 language,xiy,Xipaya,false
 language,xjb,Minjungbal,false
 language,xjt,Jaitmatang,false
@@ -7893,12 +7895,12 @@ language,yer,Tarok,false
 language,yes,Nyankpa,false
 language,yet,Yetfa,false
 language,yeu,Yerukula,false
-language,yev,Yapunda,false
+language,yev,Yeri,false
 language,yey,Yeyi,false
 language,yga,Malyangapa,false
 language,ygi,Yiningayi,false
 language,ygl,Yangum Gel,false
-language,ygm,Yagomi,false
+language,ygm,Tanda,false
 language,ygp,Gepo,false
 language,ygr,Yagaria,false
 language,ygs,Yolŋu Sign Language,false
@@ -7942,9 +7944,9 @@ language,ykr,Yekora,false
 language,ykt,Kathu,false
 language,yku,Kuamasi,false
 language,yky,Yakoma,false
-language,yla,Yaul,false
+language,yla,Ulwa (Papua New Guinea),false
 language,ylb,Yaleba,false
-language,yle,Yele,false
+language,yle,Yeli Dnye,false
 language,ylg,Yelogu,false
 language,yli,Angguruk Yali,false
 language,yll,Yil,false
