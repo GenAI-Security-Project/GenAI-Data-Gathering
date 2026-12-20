@@ -76,7 +76,7 @@ Preconditions: artifacts pulled without verification; unsigned artifacts accepte
 | GDS04-T1-01 | **Ingestion controls:** Sandbox ingestion pipelines and apply content sanitation, deduplication, unsafe file-type filtering and semantic validation. | Both | Data and ML engineering | A seeded malformed or unsafe file is rejected at ingestion |
 | GDS04-T1-02 | **Package and model hygiene:** Use trusted registries only, pin dependency hashes, verify signed checkpoints, scan model files for unsafe code before loading, and load them in a sandbox. | Both | Data and ML engineering | Build fails on a hash or signature mismatch; a seeded unsafe model file is blocked before load |
 | GDS04-T1-03 | **Golden datasets and canary evaluation:** Keep immutable clean baselines and test every training run against canary triggers with known expected outputs. | Build | Data and ML engineering | A seeded canary trigger fails the run and blocks promotion |
-| GDS04-T1-04 | **Registry write protection and promotion gates:** Make promoted artifacts immutable and require human approval to promote a checkpoint and reject backdated ones. | Both | Security | An unapproved promotion attempt is refused and logged |
+| GDS04-T1-04 | **Registry write protection and promotion gates:** Make promoted artifacts immutable and require human approval to promote a checkpoint and reject backdated ones. | Both | Security | An unapproved or backdated promotion attempt is refused and logged |
 | GDS04-T1-05 | **Access control on data sources:** Restrict write access to every source that feeds training and RAG pipelines. | Both | Security | Access review shows no inherited or over-broad write permissions |
 
 ### Tier 2 (Hardening)
@@ -103,7 +103,7 @@ Preconditions: artifacts pulled without verification; unsigned artifacts accepte
 | CVE | Product | Date | What it shows | Link |
 |---|---|---|---|---|
 | CVE-2025-24357 | vLLM | 01/27/2025 | Insecure loading of checkpoints from a model hub allowed remote code execution through a malicious model file | https://nvd.nist.gov/vuln/detail/CVE-2025-24357 |
-| CVE-2026-126974 | llama.cpp | 11/18/2026 | An integer overflow in GGUF parsing let a malicious model file run code when opened | https://nvd.nist.gov/vuln/detail/CVE-2026-126974 |
+| CVE-2026-126974 | llama.cpp | 11/17/2026 | An integer overflow in GGUF parsing let a malicious model file run code when opened | https://nvd.nist.gov/vuln/detail/CVE-2026-126974 |
 | CVE-2026-130684 | vLLM | 11/18/2026 | A malicious model's config.json could redirect the served model and tokenizer to another local checkpoint, leaking its vocabulary and giving query access to private models | https://nvd.nist.gov/vuln/detail/CVE-2026-130684 |
 
 ## Incidents and research
