@@ -63,6 +63,7 @@ Autoconf-exception-generic-3.0,Autoconf generic exception for GPL-3.0,exception,
 Autoconf-exception-macro,Autoconf macro exception,exception,false
 Baekmuk,Baekmuk License,license,false
 Bahyph,Bahyph License,license,false
+BaKoMa,BaKoMa Fonts Licence,license,false
 Barr,Barr License,license,false
 bcrypt-Solar-Designer,bcrypt Solar Designer License,license,false
 Beerware,Beerware License,license,false
@@ -106,6 +107,7 @@ BSD-3-Clause-No-Nuclear-License-2014,BSD 3-Clause No Nuclear License 2014,licens
 BSD-3-Clause-No-Nuclear-Warranty,BSD 3-Clause No Nuclear Warranty,license,false
 BSD-3-Clause-Open-MPI,BSD 3-Clause Open MPI variant,license,false
 BSD-3-Clause-OpenWebUI,BSD 3-Clause - OpenWebUI variant,license,false
+BSD-3-Clause-pos-unchanged,BSD 3-Clause - position unchanged variant,license,false
 BSD-3-Clause-Sun,BSD 3-Clause Sun Microsystems,license,false
 BSD-3-Clause-Tso,BSD 3-Clause Tso variant,license,false
 BSD-4-Clause,"BSD 4-Clause ""Original"" or ""Old"" License",license,false
@@ -414,6 +416,7 @@ HPND-sell-variant-MIT-disclaimer-rev,HPND sell variant with MIT disclaimer - rev
 HPND-SMC,Historical Permission Notice and Disclaimer - SMC variant,license,false
 HPND-UC,Historical Permission Notice and Disclaimer - University of California variant,license,false
 HPND-UC-export-US,"Historical Permission Notice and Disclaimer - University of California, US export warning",license,false
+HPND-X11,Historical Permission Notice and Disclaimer - X11 variant,license,false
 HTMLTIDY,HTML Tidy License,license,false
 hyphen-bulgarian,hyphen-bulgarian License,license,false
 i2p-gpl-java-exception,i2p GPL+Java Exception,exception,false
@@ -522,6 +525,7 @@ MIT-CMU,CMU License,license,false
 MIT-enna,enna License,license,false
 MIT-feh,feh License,license,false
 MIT-Festival,MIT Festival Variant,license,false
+MIT-kdevelop-ideal,MIT KDevelop Ideal variant,license,false
 MIT-Khronos-old,MIT Khronos - old variant,license,false
 MIT-Modern-Variant,MIT License Modern Variant,license,false
 MIT-open-group,MIT Open Group variant,license,false
@@ -647,6 +651,7 @@ Parity-6.0.0,The Parity Public License 6.0.0,license,false
 Parity-7.0.0,The Parity Public License 7.0.0,license,false
 PCRE2-exception,PCRE2 exception,exception,false
 PDDL-1.0,Open Data Commons Public Domain Dedication & License 1.0,license,false
+PDL-Japan-1.0,Public Data License 1.0,license,false
 PHP-3.0,PHP License v3.0,license,false
 PHP-3.01,PHP License v3.01,license,false
 Pixar,Pixar License,license,false

@@ -41,7 +41,7 @@ def test_unknown_cwe_and_atlas():
 
 
 def test_deprecated_cwe_and_retired_atlas_warn():
-    assert levels({"cwe_ids": ["CWE-1"]}) == [WARN]
+    assert levels({"cwe_ids": ["CWE-71"]}) == [WARN]  # deprecated weakness; CWE 5.x dropped categories such as CWE-1
     assert levels({"mitre_atlas_mapping": ["AML.T0019"]}) == [WARN]
 
 
