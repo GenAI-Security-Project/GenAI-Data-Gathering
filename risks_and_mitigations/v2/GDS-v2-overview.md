@@ -30,7 +30,7 @@ The result is one full reference list, with a short Top 10 edition drawn from it
 - **Template:** locked. [`GDS-v2-entry-template.md`](GDS-v2-entry-template.md) keeps its headings, order and limits until release. The only change since 1 December is the Date column in MM/DD/YYYY for the CVE and incident tables (#147).
 - **v1 entries:** all 21 are converted to the template as first drafts, in `entries/`. All are within the size limit.
 - **New entries:** one is drafted, `GDS22` (Trusting AI-Generated Classification and Metadata). One more is nominated (see "New entries").
-- **Review:** CVEs are checked against their records in GDS01 and GDS16 only. In the other drafts they are carried over from v1 unchecked. The content added in v2 has not had subject-matter review.
+- **Review:** entry leads will revamp and check every entry, including each CVE against its record and the content added in v2.
 - **Diagrams:** the diagram standard is drafted and GDS01 has a diagram. The rest are added after the list is locked.
 
 ## Scope statement
@@ -267,7 +267,7 @@ All 21 v1 entries have completed the first step. The batches below are review ba
 
 | Batch | Sprint | Content | Codes |
 |---|---|---|---|
-| 1 | 1 | 4 v1 entries that need the least review (GDS01 and GDS16 already have checked CVEs) | Provisional |
+| 1 | 1 | 4 v1 entries that need the least review | Provisional |
 | 2 | 2 | 4 v1 entries needing expert review only | Provisional |
 | 3 | 3 | 2 v1 entries one reviewer can close alone | Provisional |
 | 4 | 4 | 6 v1 entries, plus the first new entries | Provisional |
