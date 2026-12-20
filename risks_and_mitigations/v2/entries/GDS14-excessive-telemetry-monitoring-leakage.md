@@ -100,6 +100,7 @@ Preconditions: body-level logging on by default; broad search and export rights;
 | Name | Type | Date | What it shows | Link |
 |---|---|---|---|---|
 | Mixpanel incident disclosed by OpenAI | Incident | 11/26/2025 | A third-party analytics provider became the point of exposure | https://openai.com/index/mixpanel-incident/ |
+| GMI Cloud inference logging incident | Incident | 11/24/2026 | Keeping prompt and response content for diagnostics creates another place where sensitive AI data can be exposed. GMI Cloud confirmed unauthorized access to its logging system and reported that stored prompts and responses may have been exposed. | https://www.gmicloud.ai/en/blog/security-incident-affecting-gmi-cloud-endpoints-on-openrouter |
 
 ## Mappings
 
@@ -113,9 +114,9 @@ Preconditions: body-level logging on by default; broad search and export rights;
 ## References
 
 1. OpenAI, "What to know about a recent Mixpanel security incident", 2025. https://openai.com/index/mixpanel-incident/
-2. Datadog, "LLM Observability" documentation. https://docs.datadoghq.com/llm_observability/
-3. Datadog, "Prompt tracking for LLM applications". https://docs.datadoghq.com/llm_observability/monitoring/prompt_tracking/
-4. Datadog, "LLM Observability" product page. https://www.datadoghq.com/product/llm-observability/
+2. OpenTelemetry, "GenAI semantic attribute registry," entries for input messages, output messages, and tool-call arguments and results. https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/registry/README.md
+3. OpenTelemetry, "Semantic conventions for GenAI client inference spans," prompt name, version, and opt-in template variables. https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/registry/spans/gen_ai.client.inference.md
+4. OpenTelemetry, "Semantic conventions for generative AI spans," section "Capturing instructions, inputs, and outputs." https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/README.md#capturing-instructions-inputs-and-outputs
 ---
 
 ## Conversion notes (delete before publishing)
