@@ -78,15 +78,15 @@ Preconditions: silent failover; no rate limits at the retrieval tier; restore pr
 
 | ID | Control | Scope | Owner | Verification |
 |---|---|---|---|---|
-| GDS17-T2-01 | **Erasure-aware replication:** Propagate erasure operations synchronously to all replicas and failover targets. | Build | Data and ML engineering | A record erased on the primary is absent from every replica |
-| GDS17-T2-02 | **AI-artifact backup validation:** Include semantic correctness checks for embedding indexes and model checkpoints in restore drills. | Build | Data and ML engineering | The restore drill report includes retrieval and output checks |
+| GDS17-T2-01 | **Erasure-aware replication:** Propagate erasure operations synchronously to all replicas and failover targets. | Build | Data and ML engineering | Records erased on the primary are absent from all replicas, and pre-cutover probes after restoring a snapshot predating deletion and revocation return permitted records but no erased records, records now denied to the caller or other tenants’ private records |
+| GDS17-T2-02 | **AI-artifact backup validation:** Include semantic correctness checks for embedding indexes and model checkpoints in restore drills. | Build | Data and ML engineering | The drill report confirms backup integrity before use, intact indexes and checkpoints compatible with the serving pipeline before cutover, and retrieval of expected documents that support the generated answers |
 
 ### Tier 3 (Advanced)
 
 | ID | Control | Scope | Owner | Verification |
 |---|---|---|---|---|
-| GDS17-T3-01 | **Semantic probe suite:** Run regression tests of retrieval quality against known-good query and result pairs on every restore and continuously in production. | Build | Data and ML engineering | Probe results are recorded for each restore and tracked in production |
-| GDS17-T3-02 | **Recovery objectives for AI components:** Define and contractually enforce recovery time and recovery point objectives for vector stores, model registries and embedding pipelines as distinct tiers. | Both | Security | Documented objectives, tested at least once a year |
+| GDS17-T3-01 | **Semantic probe suite:** Run regression tests of retrieval quality against known-good query and result pairs on every restore and continuously in production. | Build | Data and ML engineering | Recorded scores for representative queries after each restore and in production meet predefined, documented tolerances against an approved baseline reflecting current access and erasures, with no unauthorized results |
+| GDS17-T3-02 | **Recovery objectives for AI components:** Define and contractually enforce recovery time and recovery point objectives for vector stores, model registries and embedding pipelines as distinct tiers. | Both | Security | At least annually, drills show each tier meets its documented RTO (disruption to validated recovery) and RPO (age of the last consistent state actually restored, measured at disruption) |
 
 ## Known CVEs and exploits
 
