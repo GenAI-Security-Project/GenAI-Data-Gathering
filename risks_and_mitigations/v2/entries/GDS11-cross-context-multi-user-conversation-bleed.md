@@ -31,7 +31,7 @@ LLM systems reuse conversation state, memory and compute across sessions, users 
 
 - **Session and connector layer:** mishandled conversation IDs, or a connector object reused across clients, put one user's content into another's context.
 - **Retrieval layer:** a shared vector store with soft filters, or a filter applied after ranking, returns fragments, metadata or paraphrases of another tenant's content.
-- **Memory layer:** an agent keeps many users' histories in one store. Lookups match on meaning, not on whose history it is. Loss of source restrictions when an agent writes to memory is covered in GDS07.
+- **Memory layer:** an agent keeps many users' histories in one store. Lookups match on meaning, not on whose history it is.
 - **Serving layer:** key-value and response caches shared across tenants for performance can expose fragments of earlier prompts or completions.
 
 Unlike a conventional access control failure, the leak arrives inside a fluent answer, often paraphrased, with no error raised. It can go unnoticed. Many cases appear only under concurrent load, so single-user testing misses them.
