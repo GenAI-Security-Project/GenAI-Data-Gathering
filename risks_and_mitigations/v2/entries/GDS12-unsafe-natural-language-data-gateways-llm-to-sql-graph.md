@@ -142,7 +142,6 @@ Preconditions: free-form query generation; a single privileged connection; no pe
 - The Supabase item is a demonstration on dummy data. The vendor states that no customer is known to have been affected. The date is the one shown on the authors' page; the work was already being cited on 07/06/2025.
 - The T1-02 wording was tested on PostgreSQL 16: with a row policy keyed to a session setting, one read-only SELECT calling `set_config` returned another region's rows. Keying the policy to the database role, or blocking that function (T2-01), avoids this. In the same version, a view created with default settings ignored the base table's row policy; creating it with `security_invoker` fixed this.
 - Minimum group size (T2-04) and the filter and join check (T2-02) are practitioner judgment and need subject-matter review.
-- Dates to confirm on arxiv.org: 2611.35948 (a stored copy of its page shows 11/30/2026, the table has 11/26/2026) and 2607.22115 (07/24/2026 is from a stored copy).
 - Loss types still need an insurance reviewer's agreement.
 
 **Content moved out of this entry**
